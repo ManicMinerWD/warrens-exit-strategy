@@ -194,13 +194,14 @@ if (document.readyState !== "loading") {
             <tr><td>Council rates</td><td class="num">$777</td></tr>
             <tr><td>Property management</td><td class="num">$2,060</td></tr>
             <tr><td>Maintenance (est.)</td><td class="num">$1,500</td></tr>
-            <tr style="border-top:1px solid var(--teal);"><td><strong>Total costs</strong></td><td class="num" style="font-weight:600;">$35,387</td></tr>
+            <tr style="border-top:1px solid var(--teal);"><td><strong>Total cash costs</strong></td><td class="num" style="font-weight:600;">$35,387</td></tr>
             <tr><td>Rent income ($560/wk)</td><td class="num">$29,120</td></tr>
-            <tr style="border-top:1px solid var(--teal);color:var(--coral);"><td><strong>Annual loss</strong></td><td class="num" style="font-weight:600;">$6,267</td></tr>
+            <tr style="border-top:1px solid var(--teal);color:var(--coral);"><td><strong>Annual cash loss</strong></td><td class="num" style="font-weight:600;">$6,267</td></tr>
+            <tr><td colspan="2" class="muted" style="font-size:11px;">Depreciation claimed on 302/108 + G5/108 (~$88,541 cumulative through 30 Jun 2026, per their schedules) is a separate, non-cash deduction and is not included above.</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note" style="margin-top:8px;font-size:11px;">Based on actual council rates ($777) and $560/week rent. Interest assumes 6.5% on outstanding loan ($275,000). Body corp, property management, and maintenance are estimates.</p>
+      <p class="note" style="margin-top:8px;font-size:11px;">Based on actual council rates ($777) and $560/week rent. Interest assumes 6.5% on outstanding loan ($275,000). Body corp, property management, and maintenance are estimates. The $800/month average running-cost loss you referenced (~$9,600/yr across the Carlton units) is a per-unit running-cost average, not an addition to these figures — it is already embedded in the body corporate, rates, property management and maintenance lines for 302/108 and G5/108. If it is intended as an <em>additional</em> deduction on top of those lines, tell me and I will add it; on that basis it would add ~$86,400 over the 9 years to 30 Jun 2026 to the loss pool.</p>
     </div>
     <div>
       <h3>Estimated cumulative losses (long-term rental)</h3>
@@ -212,19 +213,21 @@ if (document.readyState !== "loading") {
             <tr><td>Year 4–9 (2009–2015) — rent $430–500/wk</td><td class="num">~$58,000</td></tr>
             <tr><td>Year 10–16 (2015–2023) — rent $500–560/wk</td><td class="num">~$46,000</td></tr>
             <tr><td>Year 17+ (2023–2026) — rent $560/wk</td><td class="num">~$30,000</td></tr>
-            <tr style="border-top:2px solid var(--teal);"><td><strong>Estimated total (19 yrs)</strong></td><td class="num" style="font-weight:600;color:var(--teal);"><strong>~$156,000</strong></td></tr>
+            <tr style="border-top:1px solid var(--teal);"><td><strong>Estimated total (19 yrs)</strong></td><td class="num" style="font-weight:600;color:var(--teal);"><strong>~$156,000</strong></td></tr>
+            <tr style="border-top:2px solid var(--teal);"><td><strong>302/108 + G5/108 depreciation claimed (Division 43 + 40, through 30 Jun 2026)</strong></td><td class="num" style="font-weight:600;color:var(--teal);"><strong>~$88,541</strong></td></tr>
+            <tr style="border-top:2px solid var(--teal);"><td><strong>Total available to offset CGT</strong></td><td class="num" style="font-weight:700;color:var(--teal);"><strong>~$244,541</strong></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note" style="margin-top:8px;font-size:11px;color:var(--coral);"><strong>Estimates only.</strong> The per-period losses are approximate — built up from the known rent trajectory and the current annual loss figure. Actual losses from tax returns may differ. Confirm the exact carried-forward amount with your tax adviser before relying on this.</p>
+      <p class="note" style="margin-top:8px;font-size:11px;color:var(--coral);"><strong>Estimates only for the rental-loss figure.</strong> The per-period losses are approximate — built up from the known rent trajectory and the current annual loss figure. The depreciation block (~$88,541) is computed from the Division 43/40 schedules in 302.html and g05.html, not estimated. Confirm the exact carried-forward amount with your tax adviser before relying on this.</p>
     </div>
   </div>
 
   <div class="totals-row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;">
     <div class="total-card" style="flex:1;min-width:200px;background:var(--sand-dark);color:var(--ink);padding:14px 16px;border-radius:8px;">
       <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.5px;opacity:0.85;margin-bottom:4px;">Carried-forward losses available to offset CGT</div>
-      <div style="font-size:22px;font-weight:700;">~$156,000</div>
-      <div style="font-size:11px;opacity:0.9;margin-top:2px;">Long-term rental losses over ~19 years</div>
+      <div style="font-size:22px;font-weight:700;">~$244,541</div>
+      <div style="font-size:11px;opacity:0.9;margin-top:2px;">~$156,000 rental losses + ~$88,541 depreciation</div>
     </div>
     <div class="total-card" style="flex:1;min-width:200px;background:var(--teal);color:#fff;padding:14px 16px;border-radius:8px;">
       <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.5px;opacity:0.85;margin-bottom:4px;">CGT before offset — then $0</div>
@@ -232,7 +235,7 @@ if (document.readyState !== "loading") {
       <div style="font-size:11px;opacity:0.9;margin-top:2px;">$60k 308/108 loss + $15k rental losses</div>
     </div>
   </div>
-  <p class="note" style="margin-top:12px;font-size:12px;"><strong>How it works:</strong> CGT is $0 because two offsets are applied in sequence. 308/108 (Queensberry St) was bought in 2014 for $440,000 and sold in 2026 for $380,000, producing a <strong>$60,000 capital loss</strong>, which reduces the $110,000 CGT taxable amount to $50,000 and the $33,000 of CGT to <strong>$15,000</strong>. The carried-forward rental losses (~$156,000 available) then clear that $15,000. Rental losses remaining: ~$141,000.</p>
+  <p class="note" style="margin-top:12px;font-size:12px;"><strong>How it works:</strong> CGT is $0. 308/108 produced a <strong>$60,000 capital loss</strong> (bought 2014 for $440,000, sold 2026 for $380,000), cutting the $110,000 CGT taxable amount to $50,000 and CGT to <strong>$15,000</strong>. That residual is covered from a much larger loss pool than the earlier model assumed: ~$156,000 of carried-forward rental losses plus <strong>~$88,541 of depreciation</strong> claimed on 302/108 and G5/108 through 30 Jun 2026 (Division 43 capital works + Division 40 plant, per the schedules on 302.html and g05.html). Total pool ~$244,541 against a $15,000 residual — ample coverage, with ~$229,000 carried forward.</p>
 </div>
 
 <!-- ====== NET CASH IN HAND ====== -->
