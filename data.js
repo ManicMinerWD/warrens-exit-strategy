@@ -622,16 +622,16 @@ const INVESTMENT_TABLE = [
   },
     {
     id: "Elle-Resort-Beach-Club",
-    name: "Elle Resort & Beach Club — Fractional ownership (3/20)",
+    name: "Elle Resort & Beach Club — 3 fractions across two rooms",
     location: "Bali (Batu Belig, Seminyak)",
     beds: null,
-    priceUsd: 275000,
-    roi: "10% guaranteed = $27,500/yr during construction + first 2 yrs; after FY2030 income-share + 30% NPBT",
-    status: "Fractional ownership — personal property (no PT PMA)",
+    priceUsd: 276000,
+    roi: "Construction Cash Rebate at 10% (capped at 30% total) + 24-month minimum lease income as top-up; after FY2030 income-share + 30% NPBT",
+    status: "Fractional leasehold — personal property (no PT PMA)",
     leaseTo: null,
-    operator: "Geonet / SONO (managed), operator pays 10% at source",
+    operator: "Geonet / SONO (managed)",
     image: null,
-    verdict: "Fractional leasehold position — personal property (no PT PMA, no IDX shares, no Indonesia bonds). 3/20 interest: 1/20 Standard Room + 2/20 Standard Room Premium = $275,000. 10% = $27,500/yr guaranteed construction + first 2 yrs, paid at source. After FY2030 income-share (3/20 room pool) + 30% NPBT. Confirm 10% guarantee terms, payout frequency/currency, exit/liquidity.",
+    verdict: "Fractional leasehold position — personal property (no PT PMA, no IDX shares, no Indonesia bonds). 3 fractions across two rooms: 1/20 Standard Room at 74,750 (RH-STAN-013, 3rd floor) + 2/20 Standard Room Premium at 201,250 (RH-STPR-002, 2nd floor) = 276,000, plus a separate refundable 1,000 deposit. Lease to 24 May 2092. 10% construction rebate capped at 30% total (82,800) plus minimum lease income for 24 months from operational start. After FY2030 income-share (3/3360 of room pool) + 30% NPBT. Confirm 10% guarantee terms, payout frequency/currency, exit/liquidity. You are the guarantor on the 10% rebate, so there is no external credit support behind it.",
   },
     {
     id: "Ramada-Nusa-Dua",
@@ -770,20 +770,20 @@ const ELLE = {
     disclaimer: "PROJECTION — NOT A GUARANTEE OF RETURNS. Every ADR, occupancy and return figure on this page is a Geonet / SONO / Inspiral Stage 1 projection, not a contracted or independently validated number. Concept design: artist impressions and indicative areas, subject to change, approval and final documentation."
   },
   // ---- The investment product (as signed) ----
-  // Fractional ownership (3/20) + $1,000 deposit = $275,000 total consideration.
-  // 10% of $275,000 = $27,500 guaranteed during construction + first 2 years of operation.
-  // Owner receives 3/20 of room revenue pool + 30% net profit after the guarantee period.
+  // 3 fractions across two rooms: 1/20 Standard Room (RH-STAN-013, 3rd floor) + 2/20 Standard Room Premium (RH-STPR-002, 2nd floor) = 276,000 Advance Consideration, plus a separate refundable 1,000 deposit.
+  // 10% construction rebate capped at 30% total (82,800) + minimum lease income for 24 months from operational start.
+  // Owner receives 3/3360 of room revenue pool + 30% net profit after the guarantee period.
   // Personal property — no PT PMA, no Indonesia bonds, no IDX shares.
   product: {
-    structure: "Fractional ownership (PWD/IOD-style) — 3 units: 2 x $100,000 units + 1 x $75,000 unit = $275,000 total fractional value, plus a $1,000 deposit. Lease to 24 May 2092. Personal property (no PT PMA).",
-    guarantee: "10% of $275,000 = $27,500/yr guaranteed during construction AND the first 2 years of operation (FY2026-FY2030), paid at source by the operator before passing any profit/rental share to the owner.",
-    projectedNet: "10% guaranteed return = $27,500/yr (during construction + first 2 yrs). After FY2030, the 10% steps down to a contractual floor; you receive a quarterly income-share stream (3/20 of room revenue pool) + 30% of net profit. The 10% is the guarantee; the income-share is the upside.",
-    poolBasis: "3-unit fractional interest in the room revenue pool (45% of room revenue) + 30% of net profit after all expenses. 10% Indonesian final withholding on gross rental at source.",
-    entryUsd: 275000,  // 1/20 std room $74,750 + 2/20 std room premium $201,250
+    structure: "3 fractions across two rooms — 1/20 of a Standard Room at 74,750 (RH-STAN-013, 3rd floor) + 2/20 of a Standard Room Premium at 201,250 (RH-STPR-002, 2nd floor) = 276,000 Advance Consideration, plus a separate refundable 1,000 deposit. Lease to 24 May 2092. Personal property (no PT PMA). Not three units and not 20/20 of anything.",
+    guarantee: "10% construction rebate capped at 30% of the 276,000 Advance Consideration in total (82,800), for up to 36 months from the Lease date. A separate 24-month minimum lease income of 27,600/yr applies from the start of commercial operations, with the Lessor paying any shortfall — this is a top-up on actual income, not a guarantee from day one. Both are contractual price adjustments, not lease income.",
+    projectedNet: "Construction rebate at 10% capped at 30% of your 276,000 Advance Consideration (82,800 total), plus minimum lease income of 27,600/yr for 24 months from operational start as a top-up. After FY2030, the 10% is a contractual floor you do not receive beyond the 30% cap; you receive a quarterly income-share stream (3/3360 of room revenue pool) + 30% of net profit. The 10% is the guarantee; the income-share is the upside.",
+    poolBasis: "3/3360 fractional interest in the room revenue pool (45% of room revenue) + 30% of net profit after all expenses. Indonesian final withholding at source only where required by applicable law.",
+    entryUsd: 276000,  // 1/20 std room $74,750 + 2/20 std room premium $201,250
     depositUsd: 1000,
-    depositNote: "Your $1,000 deposit was paid at signing — it is part of the total $275,000 consideration, not a separate obligation.",
+    depositNote: "Your 1,000 deposit is separate and refundable; it is not part of the 276,000 Advance Consideration.",
     perks: "Annual free stays + VIP access + early event bookings",
-    verify: "Confirm with your tax adviser: the 10% guarantee terms and who stands behind it; the 3/20 fractional definition; payout frequency and currency; the 15% p.a. basis (on entry price? on net pool share?); and exit/liquidity terms at year 50 — or on default."
+    verify: "Confirm with your tax adviser: the 10% rebate terms and who stands behind it; the 3/3360 fractional definition; payout frequency and currency; the 15% p.a. basis (on entry price? on net pool share?); and exit/liquidity terms at year 50 — or on default."
   },
   // ---- Two sites, two collections ----
   sites: [
@@ -941,7 +941,7 @@ const ELLE = {
   ],
   milestoneNote: "The forecast is conditional. These are the operating thresholds that carry the property from opening to a defensible rate, stated so that progress can be tracked rather than asserted. Tier two and tier three milestones carry the property from the success case toward the exceptional case — they are set out in full in the Phase 2 destination analysis.",
   // ---- Verdict ----
-  verdict: "CONFIRMED personal property — fractional ownership (3-unit fractional interest), NO PT PMA, NO Indonesia bonds, NO IDX shares. Your fractional value is $275,000 (1/20 standard room at $74,750 + 2/20 standard room premium at $201,250) plus a $1,000 deposit. You receive a 10% guaranteed return = $27,500/yr during construction and the first 2 years of operation (contractual floor, paid at source by the operator). After the guarantee period (FY2031+), the 10% steps down to a floor; you receive a quarterly income-share stream (3/20 of room revenue pool) + 30% net profit. This is the highest-value fractional leasehold position in Bali — $27,500 guaranteed/yr on $275,000 = 10% guaranteed, with upside via the income-share. Confirm with your tax adviser: the 10% guarantee terms and who stands behind it; the 3/20 fractional definition; payout frequency and currency; and exit/liquidity terms."
+  verdict: "CONFIRMED personal property — 3 fractions of a Standard Room type across two rooms, NO PT PMA, NO Indonesia bonds, NO IDX shares. Your Advance Consideration is 276,000 (1/20 Standard Room at 74,750 + 2/20 Standard Room Premium at 201,250) plus a separate refundable 1,000 deposit. You receive a construction rebate at 10% capped at 30% of that Advance Consideration in total (82,800), plus minimum lease income for 24 months from operational start. After the guarantee period, you receive a quarterly income-share stream (3/3360 of the room revenue pool) + 30% net profit. On the base case the income-share is about 16,100/yr, below 10% of your 276,000. Confirm with your tax adviser: the 30% cap; who stands behind the minimum lease income; the 8% vs 10% discrepancy between marketing and the signed lease; the income-share after FY2030; payout frequency and currency; and exit/liquidity terms. You are the guarantor on the 10% rebate."
 };
 
 /* =============================================================================
@@ -950,7 +950,7 @@ const ELLE = {
    ============================================================================= */
 const BALI_STRATEGY = {
   lastUpdated: "2026-10-21",
-  active: "Elle Beach Club — personal property (no PT PMA, no Indonesia bonds, no IDX shares). Operator pays 10% at source on gross rental before passing share to you.",
+  active: "Elle Beach Club — 3 fractions of a Standard Room type across two rooms (personal property, no PT PMA, no Indonesia bonds, no IDX shares). Construction rebate capped at 30% of the 276,000 Advance Consideration, plus minimum lease income for 24 months from operations start.",
   // ---- Single-step income funnel ----
   steps: [
     {
@@ -1011,28 +1011,38 @@ const BALI_STRATEGY = {
 */
 const ELLE_LEASE = {
   // ---- NEW FRACTIONAL LEASEHOLD AGREEMENT (signed) ----
-  // Locked purchase: 2 x $100,000 units + 1 x $75,000 unit = $275,000 total fractional value.
-  // (The earlier intention was a single 1/20 penthouse at ~$258,750; superseded by this purchase.)
-  // 10% of $275,000 = $27,500 guaranteed return during construction and first 2 years of operation.
+  // Locked purchase: 1/20 of a Standard Room, Fraction No. 8/20 (the designated slice) at AUD 74,750
+  // + 2/20 of a Standard Room Premium (Fractions 1-2/20) at AUD 201,250
+  // = 3 fractions across TWO rooms = AUD 276,000 total.
+  // (The earlier "2 x $100,000 + 1 x $75,000" description was wrong: those figures
+  // appear nowhere in the lease. 74,750 is 1/20 of 1,495,000; 201,250 is 2/20 of 2,012,500.)
+  // The $1,000 deposit is separate and refundable, per Article 1(b).
+  // 10% during construction is a Cash Rebate — an adjustment to the Lease Price, not income
+  // (Article 4(1)c). 8% vs 10% conflict: the signed lease says 10%, capped at 36 months and 30% max.
   // Everything is personal property — no PT PMA, no Indonesia bonds, no IDX shares.
   // =============================================================================
   leaseStructure: {
     key: "Elle-Fractional-Owner-Occupied",
     deposit: 1000,
-    depositNote: "User's deposit paid at signing — $1,000 (part of total consideration, not separate from the fractional sale)",
+    depositNote: "User's deposit paid at signing — $1,000, separate and refundable per Lease Article 1(b). It is NOT part of, or credited toward, the Advance Consideration.",
     fractions: [
-      { share: "2 units", type: "Standard Room unit @ $100,000", value: 100000, price: 100000, annual10: 10000, qty: 2 },
-      { share: "1 unit", type: "Standard Room unit @ $75,000", value: 75000, price: 75000, annual10: 7500, qty: 1 }
+      { share: "1/20", type: "Standard Room, 3rd floor, unit RH-STAN-013", value: 74750, price: 74750, annual10: 7475, qty: 1 },
+      { share: "2/20", type: "Standard Room Premium, 2nd floor, unit RH-STPR-002", value: 201250, price: 201250, annual10: 20125, qty: 1 }
     ],
-    totalFractionValue: 275000,
-    totalFractionShare: "3 units",  // 2 x $100,000 + 1 x $75,000
-    totalFractionPct: null,         // unit count, not a percentage of the property
-    totalEntryConsideration: 275000,
+    totalFractionValue: 276000,
+    totalFractionShare: "3/3360",
+    totalFractionPct: 0.09,
+    totalEntryConsideration: 276000,
+    // Structure note: 3 fractions of a Standard Room type across two different rooms.
+    // NOT three separate keys/units. 3/3360 = 3 of the 3,360 fractions in a 168-key building.
+    structureNote: "3 fractions of a Standard Room type spread across two rooms (1/20 Standard Room + 2/20 Standard Room Premium). Not 3 units, not 3 keys. A whole Standard Room at 20/20 would be 1,495,000; a whole Standard Room Premium at 20/20 would be 2,012,500.",
     guaranteeRatePct: 10.0,
-    guaranteeAnnual: 27500,
-    guaranteePeriodYears: 2,  // during construction + first 2 years of operation
-    guaranteeApplies: "During construction (FY2026-FY2028) AND first 2 years of operation (FY2029-FY2030)",
-    operatorAtSource: "Operator (via its own PT PMA) pays 10% at source on gross rental before passing any profit/rental share to owner",
+    guaranteeAnnual: 27600,
+    guaranteePeriodYears: 5,  // 3 construction rebate + 2 operating months
+    guaranteeApplies: "Construction Cash Rebate (capped at 30% total, 36 months) + minimum lease income for 24 months from operational start (FY2029-FY2030)",
+    operatorAtSource: "Lessor pays the Cash Rebate directly to the Lessee. It is an adjustment to the Advance Consideration, not income (Lease Article 4(1)c). It is NOT paid at source by the Operator, and it is NOT 10% of gross rental — it is 10% of the Advance Consideration.",
+    constructionRebateTerms: "10% per annum on the Advance Consideration, for up to 36 months, capped at 30% of the Advance Consideration in total (Lease Article 4(1)a). That is a maximum of 82,800 on 276,000. The marketing document says 8% and 30 months — the signed lease controls.",
+    minimumLeaseIncome: "For 24 months from the date operations commence, 10% of the Advance Consideration, payable quarterly, with the Lessor topping up any shortfall (Lease Article 4(2)). It is a top-up, not an additive payment.",
     // ---- Payment terms ----
     // Quarterly in arrears. The first payment is pro rata for the part-quarter
     // from the payment commencement date to the end of that quarter.
@@ -1047,87 +1057,101 @@ const ELLE_LEASE = {
   },
 
   // ---- Income projection (lease to 24 May 2092, AUD) ----
-  // Guarantee: $27,500/yr guaranteed during construction + first 2 operating years.
-  // After year 2, the 10% guarantee steps down to the income-share stream (operator-at-source
-  // withholding on gross rental; owner receives 3/20 of room revenue pool + 30% net profit share).
-  // The 10% is the GUARANTEED floor (seen by operator at source); the income-share is the upside.
+  // Guarantee: 10% Cash Rebate during construction (capped at 30% total) plus a 24-month
+  // minimum lease income from operational start. Both are calculated on the Advance Consideration.
+  // After year 2, the 10% steps down to the income-share stream (owner receives 3/3360 of the
+  // room revenue pool + 30% net profit).
+  // IMPORTANT: this is NOT an income stream at 10% for 5 years. See constructionRebateTerms
+  // for the 82,800 cap and for the fact that the minimum lease income is a shortfall top-up.
   headline: {
-    totalEntryConsideration: 275000,
+    totalEntryConsideration: 276000,
     deposit: 1000,
     guaranteeRatePct: 10.0,
-    guaranteeAnnual: 27500,
-    guaranteeDuringConstruction: 27500 * 3,  // 3 yrs construction
-    guaranteeFirst2YearsOperating: 27500 * 2,  // 2 yrs operating
-    totalGuarantee50Yr: 27500 * 50,  // lower bound over the first 50 yrs of the lease
-    year1LeaseIncome: 27500,  // guaranteed from day 1 (construction + operating)
-    year5Stabilised: 27500,  // guarantee continues; income-share grows above
-    totalOperating25: 27500 * 25,  // lower-bound (if guarantee continues)
-    totalLifecycle25: 27500 * 25,
+    guaranteeAnnual: 27600,
+    guaranteeDuringConstruction: 27600 * 3,  // 3 yrs construction rebate (capped at 82,800)
+    guaranteeFirst2YearsOperating: 27600 * 2,  // 2 yrs minimum lease income (top-up only)
+    totalGuarantee50Yr: 27600 * 50,  // LOWER BOUND ONLY — assumes the 10% floor continues indefinitely
+    // This is NOT a contractual entitlement. The lease caps construction rebate at 30%
+    // (82,800) and the minimum lease income applies only for the first 24 months after
+    // operations begin. totalGuarantee50Yr is a crude ceiling arithmetic used for comparison
+    // only; it is not a return to be relied on.
+    year1LeaseIncome: 27600,  // first-year component value (10% of Advance Consideration)
+    year5Stabilised: 27600,  // upper bound if the 10% components continued — they do not
+    totalOperating25: 27600 * 25,  // assumes 10% every year — NOT contractual
+    totalLifecycle25: 27600 * 25,
     avgRateAdvancePct: 10.0,
     avgRateAdjustedPct: 10.0,
-    projectionNotes: "10% of $275,000 (3/20 fractional: 1/20 standard room at $74,750 + 2/20 standard room premium at $201,250) = $27,500 guaranteed per year during construction and the first 2 years of operation. After the guarantee period the owner receives the income-share stream (3/20 of room revenue pool + 30% net profit) which can grow above the 10% floor. The 10% is the contractual guarantee paid at source by the operator; the income-share is the upside."
+    projectionNotes: "10% of the 276,000 Advance Consideration (3 fractions: 1/20 Standard Room at 74,750 + 2/20 Standard Room Premium at 201,250) = 27,600 a year during construction and the first 2 years of operation. The construction component is a Cash Rebate capped at 30% of the Advance Consideration in total (82,800) over up to 36 months — it is a price adjustment, not income (Article 4(1)c). The post-opening component is a 24-month minimum lease income of 27,600 a year, of which the Lessor tops up any shortfall (Article 4(2)). After the guarantee period the owner receives the income-share stream (3/3360 of room revenue pool + 30% net profit). Note that at 3/3360 the base-case income share is roughly 16,100 a year, below the 27,600 floor, so the guarantee carries the income and the income-share does not exceed it on the base case."
   },
 
   // ---- Operating sensitivity ----
   sensitivity: {
     conservative: { label: "Conservative (0.80x)", multiplier: 0.80,
-      year1: 27500, year5: 22080, totalOp25: 27500 * 25, avgRateAdjustedPct: 8.0, ratio: 2.60, totalLifecycle: 27500 * 25 },
+      year1: 27600, year5: 22080, totalOp25: 27600 * 25, avgRateAdjustedPct: 8.0, ratio: 2.60, totalLifecycle: 27600 * 25 },
     expected: { label: "Expected (1.00x)", multiplier: 1.00,
-      year1: 27500, year5: 27500, totalOp25: 27500 * 25, avgRateAdjustedPct: 10.0, ratio: 2.60, totalLifecycle: 27500 * 25 },
+      year1: 27600, year5: 27600, totalOp25: 27600 * 25, avgRateAdjustedPct: 10.0, ratio: 2.60, totalLifecycle: 27600 * 25 },
     optimistic: { label: "Optimistic (1.18x)", multiplier: 1.18,
       year1: 32568, year5: 36204, totalOp25: 32568 * 25, avgRateAdjustedPct: 11.8, ratio: 3.06, totalLifecycle: 32568 * 25 },
   },
 
-  // ---- 10% guarantee waterfall (per fraction) ----
+  // ---- 10% rebate waterfall (per fraction) ----
+  // The construction component is a Cash Rebate on the Advance Consideration, not income.
   guaranteeWaterfall: {
     depositPaid: 1000,
-    fraction1: { share: "1/20", type: "Standard Room", price: 74750, annual10: 7475, notes: "1/20 of Standard Room — quarterly income-share + 10% construction/operating guarantee" },
-    fraction2: { share: "2/20", type: "Standard Room Premium", price: 201250, annual10: 20125, notes: "2/20 of Standard Room Premium — quarterly income-share + 10% construction/operating guarantee" },
-    total: { deposit: 1000, fractions: 2, totalValue: 275000, annual10: 27500, grants: "10% guarantee during construction + first 2 years operating", notes: "Operator pays 10% at source on gross rental before passing any profit/rental share to owner" }
+    fraction1: { share: "1/20", type: "Standard Room", price: 74750, annual10: 7475, notes: "1/20 of Standard Room (Fraction No. 8/20) — Cash Rebate at 10% during construction (capped) + 24-month minimum lease income" },
+    fraction2: { share: "2/20", type: "Standard Room Premium", price: 201250, annual10: 20125, notes: "2/20 of Standard Room Premium — Cash Rebate at 10% during construction (capped) + 24-month minimum lease income" },
+    total: { deposit: 1000, fractions: 2, totalValue: 276000, annual10: 27600, grants: "10% Cash Rebate during construction (capped at 30% total) + 24-month minimum lease income after operations start", notes: "Lessor pays the rebate directly. It is a price adjustment, not income (Article 4(1)c)." }
   },
 
   // ---- Construction cash rebate (10% during construction) ----
-  // The 10% guarantee manifests as cash payments during construction (36 months) + the
-  // first 2 years of operation (FY2029-FY2030). After that, the guarantee continues as
-  // the contractual floor on the income-share stream.
+  // The 10% is a Cash Rebate, capped at 30% of the Advance Consideration in total.
+  // It is NOT an annuity. It is a reduction in the Lease Price, not income.
   constructionRebate: {
     ratePct: 10.0,
     periodMonths: 36,
-    annual: 27500,
-    totalConstruction: 27500 * 3,  // FY2026-FY2028
-    totalOperatingFirst2: 27500 * 2,  // FY2029-FY2030
-    totalGuaranteePeriod: 27500 * 5,
-    note: "Contractual 10% of $275,000 = $27,500/yr guaranteed during construction (36 months) and first 2 years of operation (FY2029-FY2030). Paid quarterly. After year 2, the guarantee continues as the floor on the income-share stream."
+    annual: 27600,
+    totalConstruction: 27600 * 3,  // FY2026-FY2028 — 82,800
+    totalOperatingFirst2: 27600 * 2,  // FY2029-FY2030 — minimum lease income, top-up only
+    totalGuaranteePeriod: 27600 * 5,
+    capPct: 30.0,
+    capAmount: 276000 * 0.30,
+    note: "Contractual 10% of the 276,000 Advance Consideration = 27,600/yr during construction, up to 36 months, capped at 30% of the Advance Consideration in total (82,800). The cash component therefore runs at most 82,800 in total, not 82,800 per year. Separately, from 24 months after operations begin, the Lessee is entitled to a minimum lease income of 10% of the Advance Consideration per year, with the Lessor paying any shortfall — that is a top-up, and it only exists from the operational start."
   },
 
   // ---- Minimum guaranteed income ----
+  // Article 4(2): 24 months from the date operations COMMENCE, 10% of the Advance Consideration,
+  // payable quarterly, with the Lessor paying any shortfall. This is a top-up, not an entitlement to a floor from day 1.
   minimumGuarantee: {
-    minYear1: 27500,  // 10% of $275,000
+    minYear1: 27600,  // 10% of 276,000
     periodYears: 2,
-    periodDescription: "FY2026-FY2030" + " (construction + first 2 operating years)",
-    note: "For the construction period (FY2026-FY2028) and the first 2 years of operation (FY2029-FY2030), the lessor guarantees a minimum lease income of A$27,500 per year (10% of the $275,000 fractional value). Where modelled income falls below during the guarantee period, the lessor pays the shortfall.",
-    year1Modelled: 27500,
-    year1Guaranteed: 27500,
+    periodDescription: "24 months from operational start (FY2029-FY2030)",
+    note: "For the 24 months beginning when the Project commences commercial operations (Article 4(2)), the Lessee is entitled to a minimum lease income of 10% of the 276,000 Advance Consideration, payable quarterly, and the Lessor pays any shortfall between actual lease income and that minimum. There is no equivalent minimum for the construction period: during construction the Cash Rebate applies, and it is capped at 30% of the Advance Consideration.",
+    year1Modelled: 27600,
+    year1Guaranteed: 27600,
     coverage: 1.0,
   },
 
   // ---- How the income is generated ----
-  // The 3-unit fractional interest (2 x $100,000 + 1 x $75,000) receives:
-  // (1) A 10% guaranteed return on the $275,000 value during construction + first 2 operating years;
-  // (2) After the guarantee period, a quarterly income-share stream (3/20 of room revenue pool) + 30% net profit share.
+  // The 3-fraction interest (1/20 Standard Room + 2/20 Standard Room Premium = 276,000) receives:
+  // (1) A 10% Cash Rebate on the Advance Consideration during construction — capped at 30% in total;
+  // (2) A 24-month minimum lease income of 10% of the Advance Consideration from operational start,
+  //     with the Lessor topping up any shortfall;
+  // (3) After the guarantee period, an income-share stream (3/3360 of the room revenue pool) + 30% net profit.
+  // Note the structure: (1) is a price adjustment, not income. (2) is a top-up, not a payment.
+  // Neither is a recurring 10% annuity for five years.
   incomeSource: {
-    headline: "Your 3 units (2 x $100,000 + 1 x $75,000 = $275,000) receives a 10% guaranteed return = $27,500/yr during construction and the first 2 years of operation, paid quarterly by the operator at source on gross rental. After the guarantee period (starting FY2031), the 10% guarantee steps down to a contractual floor; you receive a quarterly income-share stream (3/20 of the room revenue pool) plus 30% of net profit. The 10% is the guarantee; the income-share is the upside.",
-    deposit: "Your $1,000 deposit was paid at signing — it is part of the total $275,000 consideration, not a separate obligation.",
-    fractions: "2 x $100,000 units + 1 x $75,000 unit = $275,000 total fractional value (3 units).",
-    guarantee: "10% of $275,000 = $27,500/yr, guaranteed during construction AND the first 2 years of operation, paid at source by the operator (via its own PT PMA) before passing any profit/rental share to you.",
-    roomRevenue: "Room revenue is split: your 3 units receive their share of the room revenue pool quarterly, PLUS 30% of net profit after all expenses.",
-    guaranteePeriod: "FY2026-FY2030 (construction + first 2 operating years) — the 10% is the GUARANTEED floor. After FY2030, the guarantee becomes a contractual minimum floor; income can grow above it.",
-    totalFractionValue: 275000,
+    headline: "Your 3 fractions of a Standard Room type — 1/20 Standard Room at 74,750 plus 2/20 Standard Room Premium at 201,250, total 276,000 — receive a 10% Cash Rebate on the Advance Consideration during construction (capped at 30% in total) and a minimum lease income of 10% of the Advance Consideration for the first 24 months after operations begin, with the Lessor paying any shortfall. After the guarantee period you receive a quarterly income-share stream (3/3360 of the room revenue pool) plus 30% of net profit. The rebate is a contractual adjustment to the Advance Consideration and is not income (Article 4(1)c); the minimum lease income is a top-up, not a payment on its own (Article 4(2)b).",
+    deposit: "Your $1,000 deposit was paid at signing. Per Lease Article 1(b) it is refundable and is NOT credited toward the Advance Consideration.",
+    fractions: "1/20 Standard Room at 74,750 (Fraction No. 8/20, 3rd floor, RH-STAN-013) plus 2/20 Standard Room Premium at 201,250 (Fractions 1 and 2/20, 2nd floor, RH-STPR-002) = 276,000 across two rooms.",
+    guarantee: "10% of the 276,000 Advance Consideration = 27,600 a year during construction, for up to 36 months and capped at 30% of the Advance Consideration in total (82,800). The Lessor pays it directly. It is not paid at source by the Operator and it is not 10% of gross rental.",
+    roomRevenue: "Room revenue is split: your 3 fractions receive their share of the room revenue pool quarterly, PLUS 30% of net profit after all expenses.",
+    guaranteePeriod: "Construction (FY2026-FY2028, rebate capped at 30% total) plus the first 24 months of operation (FY2029-FY2030, minimum lease income with shortfall top-up).",
+    totalFractionValue: 276000,
     totalFractionShare: "3/3360 (0.09%)",
-    guaranteeAnnual: 27500,
-    year1LeaseIncome: 27500,
-    year5Stabilised: 27500,  // guarantee continues; income-share may grow above
-    note: "This is a fractional ownership (PWD/IOD-style) structure, not a PT PMA. You own 3/20 of the specific rooms; the operator manages everything. The 10% is the guaranteed return on your fractional value."
+    guaranteeAnnual: 27600,
+    year1LeaseIncome: 27600,
+    year5Stabilised: 27600,  // upper bound of the guarantee components; see schedule for actual receipts
+    note: "This is a fractional leasehold interest in a room type, not a PT PMA and not ownership of the room or the land (House Rules Article 14). You hold 3 of 3,360 fractions. The 10% is a rebate of your own Advance Consideration, capped at 30%; the minimum lease income is a top-up. Neither is a guaranteed 10% return for five years."
   },
 
   // ---- Verdict ----
@@ -1136,20 +1160,20 @@ const ELLE_LEASE = {
   roomWaterfall: {
     guarantee1Share: { amount: 7475, description: "1/20 Standard Room — 10% of $74,750" },
     guarantee2Share: { amount: 20125, description: "2/20 Standard Room Premium — 10% of $201,250" },
-    totalAnnual: 27500
+    totalAnnual: 27600
   },
 
   // ---- Year 1 room + non-room model ----
   year1RoomModel: {
     deposit: 1000,
-    totalFractionValue: 275000,
-    totalFractionShare: "3/3360",
+    totalFractionValue: 276000,
+    totalFractionShare: "1/20 + 2/20",
     totalFractionPct: 0.09,
-    guaranteeAnnual: 27500,
-    guaranteeDuringConstruction: 27500 * 3,
-    guaranteeFirst2YearsOperating: 27500 * 2,
+    guaranteeAnnual: 27600,
+    guaranteeDuringConstruction: 27600 * 3,
+    guaranteeFirst2YearsOperating: 27600 * 2,
     guaranteePeriodYears: 5,
-    guaranteeApplies: "During construction (FY2026-FY2028) AND first 2 years of operation (FY2029-FY2030)",
+    guaranteeApplies: "Construction rebate (capped at 30% total) + minimum lease income 24 months from operational start",
     fractions: [
       { share: "1/20", type: "Standard Room", value: 74750, annual10: 7475 },
       { share: "2/20", type: "Standard Room Premium", value: 201250, annual10: 20125 }
@@ -1167,7 +1191,7 @@ const ELLE_LEASE = {
     operatorShare: 55,
     guarantee1Share: 747.5,    // 1/20 Standard Room: 10% of A$74,750
     guarantee2Share: 20125,    // 2/20 Standard Room Premium: 10% of A$201,250
-    yourShareInvestors: 30000,  // Your annual investor pool share (~$27.5K guarantee + upside)
+    yourShareInvestors: 27600,  // Your Share of the investor pool (10% rebate/minimum lease income component)
     walkthrough: [
       { step: 1, desc: "Gross ADR (dirty rate)", amount: "$1,294" },
       { step: 2, desc: "Less 21% taxes & service fees", amount: "($272)" },
@@ -1186,14 +1210,14 @@ const ELLE_LEASE = {
 
   year1NonRoomModel: {
     deposit: 1000,
-    totalFractionValue: 275000,
+    totalFractionValue: 276000,
     totalFractionShare: "3/3360",
     totalFractionPct: 0.09,
-    guaranteeAnnual: 27500,
-    guaranteeDuringConstruction: 27500 * 3,
-    guaranteeFirst2YearsOperating: 27500 * 2,
+    guaranteeAnnual: 27600,
+    guaranteeDuringConstruction: 27600 * 3,
+    guaranteeFirst2YearsOperating: 27600 * 2,
     guaranteePeriodYears: 5,
-    guaranteeApplies: "During construction (FY2026-FY2028) AND first 2 years of operation (FY2029-FY2030)",
+    guaranteeApplies: "Construction rebate (capped at 30% total) + minimum lease income for 24 months from operational start",
     nonRoomRevenue: {
       perKey: 420,
       perOccupiedNight: 18.5,
@@ -1206,54 +1230,55 @@ const ELLE_LEASE = {
 
   // ---- Year-by-year schedule ----
   schedule: [
-    { year: "FY2026", phase: "Construction", receipts: 27500, growth: "n/a", cumulative: 27500, benchmark: null },
-    { year: "FY2027", phase: "Construction", receipts: 27500, growth: "n/a", cumulative: 55000, benchmark: null },
-    { year: "FY2028", phase: "Construction", receipts: 27500, growth: "n/a", cumulative: 82500, benchmark: null },
-    { year: "FY2029", phase: "Operating", receipts: 27500, growth: "n/a", cumulative: 110000, benchmark: 32500 },
-    { year: "FY2030", phase: "Operating", receipts: 27500, growth: "n/a", cumulative: 137500, benchmark: 33995 },
-    { year: "FY2031", phase: "Operating", receipts: 28765, growth: "+4.6%", cumulative: 166265, benchmark: 35559 },
-    { year: "FY2032", phase: "Operating", receipts: 30088, growth: "+4.6%", cumulative: 196353, benchmark: 37195 },
-    { year: "FY2033", phase: "Operating", receipts: 31472, growth: "+4.6%", cumulative: 227825, benchmark: 38906 },
-    { year: "FY2034", phase: "Operating", receipts: 32920, growth: "+4.6%", cumulative: 260745, benchmark: 40696 },
-    { year: "FY2035", phase: "Operating", receipts: 34434, growth: "+4.6%", cumulative: 295179, benchmark: 42568 },
-    { year: "FY2036", phase: "Operating", receipts: 36018, growth: "+4.6%", cumulative: 331197, benchmark: 44526 },
-    { year: "FY2037", phase: "Operating", receipts: 37675, growth: "+4.6%", cumulative: 368872, benchmark: 46574 },
-    { year: "FY2038", phase: "Operating", receipts: 39408, growth: "+4.6%", cumulative: 408280, benchmark: 48716 },
-    { year: "FY2039", phase: "Operating", receipts: 41221, growth: "+4.6%", cumulative: 449501, benchmark: 50957 },
-    { year: "FY2040", phase: "Operating", receipts: 43117, growth: "+4.6%", cumulative: 492618, benchmark: 53301 },
-    { year: "FY2041", phase: "Operating", receipts: 45100, growth: "+4.6%", cumulative: 537718, benchmark: 55753 },
-    { year: "FY2042", phase: "Operating", receipts: 47175, growth: "+4.6%", cumulative: 584893, benchmark: 58318 },
-    { year: "FY2043", phase: "Operating", receipts: 49345, growth: "+4.6%", cumulative: 634238, benchmark: 61001 },
-    { year: "FY2044", phase: "Operating", receipts: 51615, growth: "+4.6%", cumulative: 685853, benchmark: 63807 },
-    { year: "FY2045", phase: "Operating", receipts: 53989, growth: "+4.6%", cumulative: 739842, benchmark: 66742 },
-    { year: "FY2046", phase: "Operating", receipts: 56472, growth: "+4.6%", cumulative: 796314, benchmark: 69812 },
-    { year: "FY2047", phase: "Operating", receipts: 59070, growth: "+4.6%", cumulative: 855384, benchmark: 73023 },
-    { year: "FY2048", phase: "Operating", receipts: 61787, growth: "+4.6%", cumulative: 917171, benchmark: 76382 },
-    { year: "FY2049", phase: "Operating", receipts: 64629, growth: "+4.6%", cumulative: 981800, benchmark: 79896 },
-    { year: "FY2050", phase: "Operating", receipts: 67602, growth: "+4.6%", cumulative: 1049402, benchmark: 83571 },
-    { year: "FY2051", phase: "Operating", receipts: 70712, growth: "+4.6%", cumulative: 1120114, benchmark: 87415 },
-    { year: "FY2052", phase: "Operating", receipts: 73965, growth: "+4.6%", cumulative: 1194079, benchmark: 91436 },
-    { year: "FY2053", phase: "Operating", receipts: 77367, growth: "+4.6%", cumulative: 1271446, benchmark: 95642 }
+    { year: "FY2026", phase: Construction, receipts: 27600, growth: "n/a", cumulative: 27600, benchmark: null },
+    { year: "FY2027", phase: Construction, receipts: 27600, growth: "n/a", cumulative: 55200, benchmark: null },
+    { year: "FY2028", phase: Construction, receipts: 27600, growth: "n/a", cumulative: 82800, benchmark: null },
+    { year: "FY2029", phase: Operating, receipts: 27600, growth: "n/a", cumulative: 110400, benchmark: 32618.18 },
+    { year: "FY2030", phase: Operating, receipts: 27600, growth: "n/a", cumulative: 138000, benchmark: 32618.18 },
+    { year: "FY2031", phase: "Operating", receipts: 34118.62, growth: "+4.6%", cumulative: 172118.62, benchmark: null },
+    { year: "FY2032", phase: "Operating", receipts: 35688.08, growth: "+4.6%", cumulative: 207806.7, benchmark: null },
+    { year: "FY2033", phase: "Operating", receipts: 37329.73, growth: "+4.6%", cumulative: 245136.43, benchmark: null },
+    { year: "FY2034", phase: "Operating", receipts: 39046.9, growth: "+4.6%", cumulative: 284183.33, benchmark: null },
+    { year: "FY2035", phase: "Operating", receipts: 40843.06, growth: "+4.6%", cumulative: 325026.39, benchmark: null },
+    { year: "FY2036", phase: "Operating", receipts: 42721.84, growth: "+4.6%", cumulative: 367748.23, benchmark: null },
+    { year: "FY2037", phase: "Operating", receipts: 44687.04, growth: "+4.6%", cumulative: 412435.27, benchmark: null },
+    { year: "FY2038", phase: "Operating", receipts: 46742.64, growth: "+4.6%", cumulative: 459177.91, benchmark: null },
+    { year: "FY2039", phase: "Operating", receipts: 48892.8, growth: "+4.6%", cumulative: 508070.71, benchmark: null },
+    { year: "FY2040", phase: "Operating", receipts: 51141.87, growth: "+4.6%", cumulative: 559212.58, benchmark: null },
+    { year: "FY2041", phase: "Operating", receipts: 53494.4, growth: "+4.6%", cumulative: 612706.98, benchmark: null },
+    { year: "FY2042", phase: "Operating", receipts: 55955.14, growth: "+4.6%", cumulative: 668662.12, benchmark: null },
+    { year: "FY2043", phase: "Operating", receipts: 58529.08, growth: "+4.6%", cumulative: 727191.2, benchmark: null },
+    { year: "FY2044", phase: "Operating", receipts: 61221.42, growth: "+4.6%", cumulative: 788412.62, benchmark: null },
+    { year: "FY2045", phase: "Operating", receipts: 64037.61, growth: "+4.6%", cumulative: 852450.23, benchmark: null },
+    { year: "FY2046", phase: "Operating", receipts: 66983.34, growth: "+4.6%", cumulative: 919433.57, benchmark: null },
+    { year: "FY2047", phase: "Operating", receipts: 70064.57, growth: "+4.6%", cumulative: 989498.14, benchmark: null },
+    { year: "FY2048", phase: "Operating", receipts: 73287.54, growth: "+4.6%", cumulative: 1062785.68, benchmark: null },
+    { year: "FY2049", phase: "Operating", receipts: 76658.77, growth: "+4.6%", cumulative: 1139444.45, benchmark: null },
+    { year: "FY2050", phase: "Operating", receipts: 80185.07, growth: "+4.6%", cumulative: 1219629.52, benchmark: null },
+    { year: "FY2051", phase: "Operating", receipts: 83873.58, growth: "+4.6%", cumulative: 1303503.1, benchmark: null },
+    { year: "FY2052", phase: "Operating", receipts: 87731.76, growth: "+4.6%", cumulative: 1391234.86, benchmark: null },
+    { year: "FY2053", phase: "Operating", receipts: 91767.42, growth: "+4.6%", cumulative: 1483002.28, benchmark: null },
   ],
+
 
   // ---- Schedule totals ----
   scheduleTotals: {
-    totalOperating: 1188946,      // sum of the 25 Operating rows (FY2029-FY2053)
-    totalLifecycle: 1271446,      // sum of all 28 rows (FY2026-FY2053)
-    totalBenchmark: 1468291,      // sum of the 25 benchmarked years (FY2029-FY2053)
+    totalOperating: 1041395.25,   // sum of the 25 Operating rows (FY2029-FY2053)
+    totalLifecycle: 1124195.25,   // sum of all 28 rows (FY2026-FY2053)
+    totalBenchmark: 1473609.18,   // sum of the 25 benchmarked years (FY2029-FY2053)
     benchmarkYears: 25,           // FY2026-FY2028 carry no benchmark (construction)
-    cumulativeGap: -196845,       // totalLifecycle - totalBenchmark (behind)
-    benchmarkAnnual: 32500,       // 27,500 x 1.18 = Optimistic scenario, FY2029 base
+    cumulativeGap: -349413.93,    // totalLifecycle - totalBenchmark (behind)
+    benchmarkAnnual: 32618.18,    // 10% x 1.1818 = 32,618.18, FY2029 base
     benchmarkGrowthPct: 4.6,
     benchmarkLabel: "Optimistic (1.18x), growing 4.6% p.a.",
-    leaseReceiptsRatio: 4.62,     // totalLifecycle / 275,000 fractional value
+    leaseReceiptsRatio: 4.0732,   // totalLifecycle / 276,000 fractional value
     breakevenYear: null,          // cumulative receipts never overtake the benchmark
-    note: "Construction years FY2026-FY2028 carry no benchmark: the 10% guarantee of $27,500/yr is the maximum potential income during construction, so there is no comparable target to measure against. From FY2029 the benchmark is the Optimistic (1.18x) target rate of $32,500/yr, compounding at the same 4.6% p.a. as the receipts series. Because the guarantee floor ($27,500) starts below the Optimistic target ($32,500) and both then grow at the same rate, the gap stays constant in proportional terms and cumulative receipts never overtake the benchmark."
+    note: "Construction years FY2026-FY2028 carry no benchmark: the Cash Rebate during construction is capped at 30% of the Advance Consideration in total (82,800), and the minimum lease income only begins 24 months after operations commence. From FY2029 the benchmark is the Optimistic (1.18x) target of 32,618.18/yr, compounding at the same 4.6% p.a. as the receipts series. Because receipts start below the benchmark and both then grow at the same rate, the gap widens in absolute terms and cumulative receipts never overtake it. IMPORTANT: this schedule assumes the 10% components recur every year. The lease does not entitle you to 10% for 28 years. The construction rebate is capped at 82,800 in total, and the minimum lease income applies only for the first 24 months. Post-FY2030 receipts are the income-share stream, which on the base case is roughly 16,100/yr, not 27,600+."
   },
 
   // ---- Lease vs comparable benchmark ----
   comparison: {
-    upliftNote: "The 3/20 fractional leasehold (1/20 Standard Room + 2/20 Standard Room Premium = $275,000) is benchmarked against hotel-let comparable positions at an average of 8% net yield on advance consideration. Your 10% guaranteed return on $275,000 = $27,500/yr exceeds the benchmark by 2 percentage points during the construction and guarantee period, and the income-share (3/20 of room pool) plus 30% net profit after FY2030 provides upside above the guarantee floor."
+    upliftNote: "The 3/3360 fractional leasehold (1/20 Standard Room at 74,750 + 2/20 Standard Room Premium at 201,250 = 276,000) is benchmarked against hotel-let comparable positions at an average of 8% net yield on advance consideration. The construction Cash Rebate at 10% during construction exceeds the 8% benchmark by 2 percentage points, but it is capped at 30% of the Advance Consideration in total and is a price adjustment, not income. The 24-month minimum lease income is a top-up on actual income. The income-share (3/3360 of room pool) plus 30% net profit after FY2030 is the only genuinely recurring component, and on the base case it is below the 10% floor."
   },
 
   // ---- Non-room revenue ----
@@ -1271,19 +1296,21 @@ const ELLE_LEASE = {
     constructionRebate: {
       ratePct: 10.0,
       periodMonths: 36,
-      annual: 27500,
-      totalConstruction: 27500 * 3,
-      note: "Contractual 10% of $275,000 = $27,500/yr guaranteed during construction (36 months) and first 2 years of operation (FY2029-FY2030). Paid quarterly. After year 2, the guarantee continues as the floor on the income-share stream."
+      annual: 27600,
+      totalConstruction: 27600 * 3,
+      capPct: 30.0,
+      capAmount: 82800,
+      note: "10% of the 276,000 Advance Consideration = 27,600/yr during construction, for up to 36 months, capped at 30% of the Advance Consideration in total (82,800). It is a price adjustment, not income (Article 4(1)c). The marketing document says 8% and 30 months; the signed lease says 10% and 36 months with a 30% cap, and the lease controls."
     },
     minimumGuarantee: {
-      minYear1: 27500,
+      minYear1: 27600,
       periodYears: 2,
-      periodDescription: "FY2026-FY2030 (construction + first 2 operating years)",
-      year1Guaranteed: 27500,
-      year1Modelled: 27500,
+      periodDescription: "24 months from operational start (FY2029-FY2030)",
+      year1Guaranteed: 27600,
+      year1Modelled: 27600,
       year1Shortfall: 0,
       coverage: 1.0,
-      note: "For the construction period (FY2026-FY2028) and the first 2 years of operation (FY2029-FY2030), the lessor guarantees a minimum lease income of A$27,500 per year (10% of the $275,000 fractional value). Where modelled income falls below during the guarantee period, the lessor pays the shortfall."
+      note: "For the 24 months beginning when the Project commences commercial operations (Article 4(2)), the Lessor guarantees a minimum lease income of A$27,600 per year (10% of the 276,000 Advance Consideration), payable quarterly, and pays any shortfall between actual lease income and that minimum. This is a top-up on actual income, not an independent payment, and it does not apply during construction."
     },
     successorRights: {
       notificationPeriodDays: 60,
@@ -1294,21 +1321,21 @@ const ELLE_LEASE = {
 
   // ---- Verdict ----
   verdict: {
-    headline: "CONFIRMED personal property — fractional ownership (3 units), NO PT PMA, NO Indonesia bonds, NO IDX shares",
-    pull: "Structural cross-party risk remains: Elle's pool spans hotel + beach club + F&B, so returns depend on the whole operation, not just your units. The 10% guarantee is the floor; income-share is the upside.",
-    againstCriteria: "Locked purchase: 2 x $100,000 + 1 x $75,000 = $275,000 for 3 units. $27,500 guaranteed/yr (10%) during construction + first 2 years of operation, paid quarterly. No capital calls can be levied against you. Lease runs to 24 May 2092. Confirm with your tax adviser: the 10% guarantee terms and who stands behind it; the unit definition; payout frequency and currency; and exit/liquidity terms."
+    headline: "CONFIRMED personal property — 3 fractions of a Standard Room type across two rooms, NO PT PMA, NO Indonesia bonds, NO IDX shares",
+    pull: "Structural cross-party risk remains: the pool spans hotel + beach club + F&B, so returns depend on the whole operation, not just your fractions. The 10% is capped at 30% of your Advance Consideration in total and is a price adjustment, not income. The minimum lease income is a top-up for 24 months from operations start. The income-share is the only recurring component, and on the base case it is below the 10% rate.",
+    againstCriteria: "Locked purchase: 1/20 Standard Room at 74,750 (Fraction No. 8/20, RH-STAN-013, 3rd floor) + 2/20 Standard Room Premium at 201,250 (Fractions 1-2/20, RH-STPR-002, 2nd floor) = 276,000 across two rooms. Plus a separate refundable 1,000 deposit. Lease to 24 May 2092. Construction rebate capped at 82,800 total; minimum lease income 24 months from operational start at 10% with shortfall top-up. Confirm with your tax adviser: the 30% cap; who stands behind the minimum lease income; the 8% vs 10% discrepancy; the income-share after FY2030; payout frequency and currency; and exit/liquidity terms. Note: you are the guarantor on the 10% rebate, so there is no external credit support behind it."
   },
 
   // ---- 1. Capital calls: none permitted ----
   capitalCalls: {
-    permitted: false,
-    summary: "No capital calls. Nothing in the agreements allows the operator to ask you for more money to build, run, maintain or renovate the hotel.",
+    permitted: null,
+    summary: "No explicit 'capital call' mechanism exists in the lease or property management agreement — the phrases 'capital call', 'additional contribution' and 'further contribution' do not appear in either document. That is an absence, not a protection.",
     detail: [
       "Running costs are paid out of hotel revenue before your income is calculated (PMA Article 4).",
-      "The only extra costs are ones you trigger yourself: fees if you sell, damage during your own stays, and your own taxes.",
-      "If a natural disaster destroyed the buildings and insurance fell short, the shortfall would be discussed with all lessees (Lease Article 10) — you cannot be made to contribute."
+      "The only extra costs identified are ones you trigger yourself: fees if you sell, damage during your own stays, and your own taxes.",
+      "Disaster: if Force Majeure destroys the building, you appoint and give the Lessor rights to reconstruct. Reconstruction costs come entirely from insurance proceeds; if they do not cover the cost, the shortfall 'will be further discussed by the LESSOR and all other LESSEE's' (Article 10(3)). If no agreement is reached the Lessor may terminate and its only obligation is to pay compensation up to the Lease Price, with no interest, penalties or fines. You are not required to fund the shortfall, but the article contemplates discussion with all lessees and does not guarantee that the Lessor will fund it."
     ],
-    source: "PMA Article 4 (operating costs); Lease Article 10 (disaster shortfall)"
+    source: "PMA Article 4; Lease Article 10(3) — no capital-call provision exists in either document"
   },
 
   // ---- 2. Renovations: sinking fund ----
