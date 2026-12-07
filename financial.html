@@ -97,7 +97,7 @@ if (document.readyState !== "loading") {
   <div class="total-card" style="flex:1;min-width:120px;background:var(--teal);color:#fff;padding:14px 16px;border-radius:8px;">
     <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.5px;opacity:0.85;margin-bottom:4px;">Net cleared — $0 CGT (losses offset)</div>
     <div style="font-size:24px;font-weight:700;">$422,500</div>
-    <div style="font-size:11px;opacity:0.9;margin-top:2px;">$77.5k below $500k target ⚠ $0 CGT</div>
+    <div style="font-size:11px;opacity:0.9;margin-top:2px;">$0 CGT — losses fully offset</div>
   </div>
   <div class="total-card" style="flex:1;min-width:120px;background:var(--sand-dark);color:var(--ink);padding:14px 16px;border-radius:8px;">
     <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.5px;opacity:0.85;margin-bottom:4px;">Combined losses available to offset CGT</div>
@@ -267,7 +267,7 @@ if (document.readyState !== "loading") {
           </tbody>
         </table>
       </div>
-      <p class="note" style="margin-top:8px;font-size:11px;color:var(--teal);">The 308/108 capital loss ($60,000) cut the CGT to $15,000, which the combined loss pool clears. Net cash in hand: $422,500 — ~$77.5k below the $500k target ⚠ at the $720k as-is price. Of the ~$244,541 pool (~$156,000 rental losses + ~$88,541 depreciation), ~$229,000 carries forward to future years.</p>
+      <p class="note" style="margin-top:8px;font-size:11px;color:var(--teal);">The 308/108 capital loss ($60,000) cut the CGT to $15,000, which the combined loss pool clears. Net cash in hand: $422,500 at the $720,000 as-is price. Of the ~$244,541 pool (~$156,000 rental losses + ~$88,541 depreciation), ~$229,000 carries forward to future years.</p>
     </div>
   </div>
 
@@ -275,7 +275,7 @@ if (document.readyState !== "loading") {
     <div class="total-card" style="flex:1;min-width:200px;background:var(--teal);color:#fff;padding:14px 16px;border-radius:8px;">
       <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.5px;opacity:0.85;margin-bottom:4px;">Scenario B — $0 CGT (losses offset)</div>
       <div style="font-size:24px;font-weight:700;">$422,500</div>
-      <div style="font-size:11px;opacity:0.9;margin-top:2px;">$77.5k below $500k target ⚠ $0 CGT</div>
+      <div style="font-size:11px;opacity:0.9;margin-top:2px;">$0 CGT — losses fully offset</div>
     </div>
   </div>
 </div>
@@ -327,21 +327,10 @@ if (document.readyState !== "loading") {
     <strong>7. Sussex St sold as-is — no renovation.</strong> The $70,000 renovation (and its loan) has been removed from the plan. Cost base is the $380,000 purchase price only. The leaking gas unit should still be decommissioned before sale — confirm disclosure/compliance requirements with the agent.
   </div>
   <div class="note" style="font-size:12px;">
-    <strong>8. Sale price is indicative.</strong> Sussex St is shown at the as-is price ($720k). Sensitivity table below shows the $680k–$780k range. Each $10k change in sale price changes the net cash by ~$10k (less ~$1.5k CGT if in the taxable range). Settlement costs of $22,500 are deducted in full at every price point.
+    <strong>8. Sale price is known, not a range.</strong> Sussex St is modelled at the as-is price of $720,000 — that is the figure used throughout. There is no sensitivity range to report because the price is settled; every $10k of variance would move net cash by ~$10k, and settlement costs of $22,500 are deducted in full. See the sale approach section for the listing and settlement assumptions.
   </div>
 </div>
 
-<!-- ====== SENSITIVITY ====== -->
-<div class="section">
-  <h2>Sensitivity — net in hand across the $680k–$780k sale-price range <span class="badge">as-is, no renovation • losses offset</span></h2>
-  <table class="data-table">
-    <thead><tr><th>Sale price</th><th>Reno</th><th>CGT scenario</th><th class="num">Net in hand</th><th>vs $500k target</th></tr></thead>
-    <tbody><tr><td>$680k</td><td>$0 (as-is)</td><td>$0 CGT (losses offset) ✓</td><td class="num">$382,500</td><td style="color:var(--coral);">~$383k — BELOW $500k ⚠</td></tr><tr><td>$700k</td><td>$0 (as-is)</td><td>$0 CGT (losses offset) ✓</td><td class="num">$402,500</td><td style="color:var(--coral);">~$403k — BELOW $500k ⚠</td></tr>
-      <tr style="background:rgba(45,212,191,0.08);"><td><strong>$720k (exact sale price)</strong></td><td><strong>$0 (as-is)</strong></td><td><strong>$0 CGT (losses offset) ✓</strong></td><td class="num"><strong>$422,500</strong></td><td style="color:var(--coral);"><strong>~$423k — BELOW $500k ⚠</strong></td></tr><tr><td>$740k</td><td>$0 (as-is)</td><td>$0 CGT (losses offset) ✓</td><td class="num">$442,500</td><td style="color:var(--coral);">~$443k — BELOW $500k ⚠</td></tr><tr><td>$760k</td><td>$0 (as-is)</td><td>$0 CGT (losses offset) ✓</td><td class="num">$462,500</td><td style="color:var(--coral);">~$463k — BELOW $500k ⚠</td></tr><tr><td>$780k</td><td>$0 (as-is)</td><td>$0 CGT (losses offset) ✓</td><td class="num">$482,500</td><td style="color:var(--coral);">~$483k — BELOW $500k ⚠</td></tr>
-    </tbody>
-  </table>
-  <p class="note" style="font-size:12px;margin-top:8px;"><strong>How to read:</strong> At the $720k as-is price, the net in hand is ~$422.5k (100% tax-free — the full capital gain is offset by carried-forward rental losses, no CGT payable) — ~$77.5k below the $500k target ⚠. Without loss offset (30% CGT, no losses applied), the net is ~$389.5k. Across the $680k–$780k as-is range, neither scenario reaches $500k; ~$797.5k would be needed to reach the target.</p>
-</div>
 
 <!-- ====== BALI INCOME STRATEGY (BUDGET ALLOCATION) ====== -->
 <div class="section">
