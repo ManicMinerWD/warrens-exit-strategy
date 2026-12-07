@@ -944,10 +944,10 @@ function renderElleLease() {
 
   // ---------- headline cards ----------
   put("#elleLeaseHeadline", `
-    <div class="total-card"><div class="label">Entry consideration</div><div class="value">A$${d.leaseStructure.totalEntryConsideration.toLocaleString()}</div><div class="sub">2 x $100,000 units + 1 x $75,000 unit + $1,000 deposit</div></div>
+    <div class="total-card"><div class="label">Entry consideration</div><div class="value">A$${d.leaseStructure.totalEntryConsideration.toLocaleString()}</div><div class="sub">3 fractions across two rooms + $1,000 deposit</div></div>
     <div class="total-card" style="background:var(--teal);color:#fff;"><div class="label" style="color:#fff;opacity:0.85;">Guaranteed return</div><div class="value" style="color:#fff;">10% = A$${d.leaseStructure.guaranteeAnnual.toLocaleString()}/yr</div><div class="sub" style="color:#fff;opacity:0.9;">during construction + first 2 years of operation</div></div>
-    <div class="total-card"><div class="label">Fractional ownership</div><div class="value">${d.leaseStructure.totalFractionShare}</div><div class="sub">3 units of the property</div></div>
-    <div class="total-card"><div class="label">Guaranteed total (50 yrs)</div><div class="value">A$${d.headline.totalGuarantee50Yr.toLocaleString()}</div><div class="sub">10% on $275,000 × 50 years of the lease to 24 May 2092</div></div>
+    <div class="total-card"><div class="label">Fractional ownership</div><div class="value">${d.leaseStructure.totalFractionShare}</div><div class="sub">3 fractions of a Standard Room type</div></div>
+    <div class="total-card"><div class="label">Rebate cap (30% total)</div><div class="value">A$${(d.leaseStructure.totalEntryConsideration * 0.30).toLocaleString()}</div><div class="sub">Maximum construction Cash Rebate over the full term — the lease does not pay 10% for 50 years</div></div>
   `);
 
   // ---------- investment product ----------
@@ -961,8 +961,8 @@ function renderElleLease() {
   put("#elleLeaseProduct", `
     <table class="data-table">
       <tbody>
-        <tr><td style="width:30%;"><strong>Structure</strong></td><td>Fractional ownership (PWD/IOD-style) — 3 units, personal property (no PT PMA).</td></tr>
-        <tr><td><strong>Deposit paid</strong></td><td>A$${d.leaseStructure.deposit.toLocaleString()} (part of total $275,000 consideration)</td></tr>
+        <tr><td style="width:30%;"><strong>Structure</strong></td><td>3 fractions across two rooms (1/20 Standard Room + 2/20 Standard Room Premium), personal property (no PT PMA).</td></tr>
+        <tr><td><strong>Deposit paid</strong></td><td>A$${d.leaseStructure.deposit.toLocaleString()} (separate and refundable, not part of the 276,000 Advance Consideration)</td></tr>
         <tr><td><strong>Fractions</strong></td><td>${fracRows}</td></tr>
         <tr><td><strong>Total fractional value</strong></td><td>A$${d.leaseStructure.totalFractionValue.toLocaleString()}</td></tr>
         <tr><td><strong>Total fractional share</strong></td><td>${d.leaseStructure.totalFractionShare} of the property</td></tr>
@@ -978,10 +978,10 @@ function renderElleLease() {
   const wf = d.roomWaterfall;
   put("#elleLeaseWaterfall", `
     <div class="waterfall">
-      <div class="row"><div class="label">10% guaranteed income (construction + first 2 yrs)</div><div class="val">A$${d.leaseStructure.guaranteeAnnual.toLocaleString()}/yr</div><div class="pct">on $275,000 fractional value</div></div>
+      <div class="row"><div class="label">Construction rebate / minimum lease income</div><div class="val">A$${d.leaseStructure.guaranteeAnnual.toLocaleString()}/yr</div><div class="pct">on 276,000 Advance Consideration</div></div>
       <div class="row"><div class="label">1/20 Standard Room — 10%</div><div class="val">A$${wf.guarantee1Share.toLocaleString()}/yr</div></div>
       <div class="row"><div class="label">2/20 Standard Room Premium — 10%</div><div class="val">A$${wf.guarantee2Share.toLocaleString()}/yr</div></div>
-      <div class="row"><div class="label">After guarantee period (FY2031+)</div><div class="val">Income-share stream (3/20 of room revenue pool) + 30% net profit</div></div>
+      <div class="row"><div class="label">After guarantee period (FY2031+)</div><div class="val">Income-share stream (3/3360 of room revenue pool) + 30% net profit</div></div>
     </div>
   `);
 
@@ -997,7 +997,7 @@ function renderElleLease() {
             <tr><td><strong>Deposit paid</strong></td><td class="num">A$${d.leaseStructure.deposit.toLocaleString()} (part of total)</td></tr>
             <tr><td><strong>Total fractional value</strong></td><td class="num">A$${d.leaseStructure.totalFractionValue.toLocaleString()}</td></tr>
             <tr><td><strong>Fractional share</strong></td><td class="num">${d.leaseStructure.totalFractionShare} (${d.leaseStructure.totalFractionPct}%)</td></tr>
-            <tr><td><strong>After guarantee period (FY2031+)</strong></td><td class="num">Income-share stream (3/20 of room revenue pool) + 30% net profit</td></tr>
+            <tr><td><strong>After guarantee period (FY2031+)</strong></td><td class="num">Income-share stream (3/3360 of room revenue pool) + 30% net profit</td></tr>
           </tbody>
         </table>
       </div>
