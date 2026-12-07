@@ -1230,48 +1230,48 @@ const ELLE_LEASE = {
 
   // ---- Year-by-year schedule ----
   schedule: [
-    { year: "FY2026", phase: Construction, receipts: 27600, growth: "n/a", cumulative: 27600, benchmark: null },
-    { year: "FY2027", phase: Construction, receipts: 27600, growth: "n/a", cumulative: 55200, benchmark: null },
-    { year: "FY2028", phase: Construction, receipts: 27600, growth: "n/a", cumulative: 82800, benchmark: null },
-    { year: "FY2029", phase: Operating, receipts: 27600, growth: "n/a", cumulative: 110400, benchmark: 32618.18 },
-    { year: "FY2030", phase: Operating, receipts: 27600, growth: "n/a", cumulative: 138000, benchmark: 32618.18 },
-    { year: "FY2031", phase: "Operating", receipts: 34118.62, growth: "+4.6%", cumulative: 172118.62, benchmark: null },
-    { year: "FY2032", phase: "Operating", receipts: 35688.08, growth: "+4.6%", cumulative: 207806.7, benchmark: null },
-    { year: "FY2033", phase: "Operating", receipts: 37329.73, growth: "+4.6%", cumulative: 245136.43, benchmark: null },
-    { year: "FY2034", phase: "Operating", receipts: 39046.9, growth: "+4.6%", cumulative: 284183.33, benchmark: null },
-    { year: "FY2035", phase: "Operating", receipts: 40843.06, growth: "+4.6%", cumulative: 325026.39, benchmark: null },
-    { year: "FY2036", phase: "Operating", receipts: 42721.84, growth: "+4.6%", cumulative: 367748.23, benchmark: null },
-    { year: "FY2037", phase: "Operating", receipts: 44687.04, growth: "+4.6%", cumulative: 412435.27, benchmark: null },
-    { year: "FY2038", phase: "Operating", receipts: 46742.64, growth: "+4.6%", cumulative: 459177.91, benchmark: null },
-    { year: "FY2039", phase: "Operating", receipts: 48892.8, growth: "+4.6%", cumulative: 508070.71, benchmark: null },
-    { year: "FY2040", phase: "Operating", receipts: 51141.87, growth: "+4.6%", cumulative: 559212.58, benchmark: null },
-    { year: "FY2041", phase: "Operating", receipts: 53494.4, growth: "+4.6%", cumulative: 612706.98, benchmark: null },
-    { year: "FY2042", phase: "Operating", receipts: 55955.14, growth: "+4.6%", cumulative: 668662.12, benchmark: null },
-    { year: "FY2043", phase: "Operating", receipts: 58529.08, growth: "+4.6%", cumulative: 727191.2, benchmark: null },
-    { year: "FY2044", phase: "Operating", receipts: 61221.42, growth: "+4.6%", cumulative: 788412.62, benchmark: null },
-    { year: "FY2045", phase: "Operating", receipts: 64037.61, growth: "+4.6%", cumulative: 852450.23, benchmark: null },
-    { year: "FY2046", phase: "Operating", receipts: 66983.34, growth: "+4.6%", cumulative: 919433.57, benchmark: null },
-    { year: "FY2047", phase: "Operating", receipts: 70064.57, growth: "+4.6%", cumulative: 989498.14, benchmark: null },
-    { year: "FY2048", phase: "Operating", receipts: 73287.54, growth: "+4.6%", cumulative: 1062785.68, benchmark: null },
-    { year: "FY2049", phase: "Operating", receipts: 76658.77, growth: "+4.6%", cumulative: 1139444.45, benchmark: null },
-    { year: "FY2050", phase: "Operating", receipts: 80185.07, growth: "+4.6%", cumulative: 1219629.52, benchmark: null },
-    { year: "FY2051", phase: "Operating", receipts: 83873.58, growth: "+4.6%", cumulative: 1303503.1, benchmark: null },
-    { year: "FY2052", phase: "Operating", receipts: 87731.76, growth: "+4.6%", cumulative: 1391234.86, benchmark: null },
-    { year: "FY2053", phase: "Operating", receipts: 91767.42, growth: "+4.6%", cumulative: 1483002.28, benchmark: null },
+    { year: "FY2026", phase: "Construction", receipts: 27600, growth: "n/a", cumulative: 27600, benchmark: null },
+    { year: "FY2027", phase: "Construction", receipts: 27600, growth: "n/a", cumulative: 55200, benchmark: null },
+    { year: "FY2028", phase: "Construction", receipts: 27600, growth: "n/a", cumulative: 82800, benchmark: null },
+    { year: "FY2029", phase: "Operating", receipts: 27600, growth: "n/a", cumulative: 110400, benchmark: 32618.18 },
+    { year: "FY2030", phase: "Operating", receipts: 28869.6, growth: "+4.6%", cumulative: 139269.6, benchmark: 34118.62 },
+    { year: "FY2031", phase: "Operating", receipts: 30197.6, growth: "+4.6%", cumulative: 169467.2, benchmark: 35688.07 },
+    { year: "FY2032", phase: "Operating", receipts: 31586.69, growth: "+4.6%", cumulative: 201053.89, benchmark: 37329.72 },
+    { year: "FY2033", phase: "Operating", receipts: 33039.68, growth: "+4.6%", cumulative: 234093.57, benchmark: 39046.89 },
+    { year: "FY2034", phase: "Operating", receipts: 34559.51, growth: "+4.6%", cumulative: 268653.08, benchmark: 40843.05 },
+    { year: "FY2035", phase: "Operating", receipts: 36149.25, growth: "+4.6%", cumulative: 304802.33, benchmark: 42721.83 },
+    { year: "FY2036", phase: "Operating", receipts: 37812.12, growth: "+4.6%", cumulative: 342614.45, benchmark: 44687.03 },
+    { year: "FY2037", phase: "Operating", receipts: 39551.48, growth: "+4.6%", cumulative: 382165.93, benchmark: 46742.64 },
+    { year: "FY2038", phase: "Operating", receipts: 41370.85, growth: "+4.6%", cumulative: 423536.78, benchmark: 48892.8 },
+    { year: "FY2039", phase: "Operating", receipts: 43273.91, growth: "+4.6%", cumulative: 466810.69, benchmark: 51141.87 },
+    { year: "FY2040", phase: "Operating", receipts: 45264.51, growth: "+4.6%", cumulative: 512075.2, benchmark: 53494.39 },
+    { year: "FY2041", phase: "Operating", receipts: 47346.68, growth: "+4.6%", cumulative: 559421.88, benchmark: 55955.13 },
+    { year: "FY2042", phase: "Operating", receipts: 49524.63, growth: "+4.6%", cumulative: 608946.51, benchmark: 58529.07 },
+    { year: "FY2043", phase: "Operating", receipts: 51802.76, growth: "+4.6%", cumulative: 660749.27, benchmark: 61221.41 },
+    { year: "FY2044", phase: "Operating", receipts: 54185.69, growth: "+4.6%", cumulative: 714934.96, benchmark: 64037.59 },
+    { year: "FY2045", phase: "Operating", receipts: 56678.23, growth: "+4.6%", cumulative: 771613.19, benchmark: 66983.32 },
+    { year: "FY2046", phase: "Operating", receipts: 59285.43, growth: "+4.6%", cumulative: 830898.62, benchmark: 70064.55 },
+    { year: "FY2047", phase: "Operating", receipts: 62012.56, growth: "+4.6%", cumulative: 892911.18, benchmark: 73287.52 },
+    { year: "FY2048", phase: "Operating", receipts: 64865.14, growth: "+4.6%", cumulative: 957776.32, benchmark: 76658.75 },
+    { year: "FY2049", phase: "Operating", receipts: 67848.94, growth: "+4.6%", cumulative: 1025625.26, benchmark: 80185.05 },
+    { year: "FY2050", phase: "Operating", receipts: 70969.99, growth: "+4.6%", cumulative: 1096595.25, benchmark: 83873.56 },
+    { year: "FY2051", phase: "Operating", receipts: 74234.61, growth: "+4.6%", cumulative: 1170829.86, benchmark: 87731.75 },
+    { year: "FY2052", phase: "Operating", receipts: 77649.4, growth: "+4.6%", cumulative: 1248479.26, benchmark: 91767.41 },
+    { year: "FY2053", phase: "Operating", receipts: 81221.27, growth: "+4.6%", cumulative: 1329700.53, benchmark: 95988.71 },
   ],
 
 
   // ---- Schedule totals ----
   scheduleTotals: {
-    totalOperating: 1041395.25,   // sum of the 25 Operating rows (FY2029-FY2053)
-    totalLifecycle: 1124195.25,   // sum of all 28 rows (FY2026-FY2053)
-    totalBenchmark: 1473609.18,   // sum of the 25 benchmarked years (FY2029-FY2053)
+    totalOperating: 1246900.53,   // sum of the 25 Operating rows (FY2029-FY2053)
+    totalLifecycle: 1329700.53,   // sum of all 28 rows (FY2026-FY2053)
+    totalBenchmark: 1473608.91,   // sum of the 25 benchmarked years (FY2029-FY2053)
     benchmarkYears: 25,           // FY2026-FY2028 carry no benchmark (construction)
-    cumulativeGap: -349413.93,    // totalLifecycle - totalBenchmark (behind)
+    cumulativeGap: -143908.38,    // totalLifecycle - totalBenchmark (behind)
     benchmarkAnnual: 32618.18,    // 10% x 1.1818 = 32,618.18, FY2029 base
     benchmarkGrowthPct: 4.6,
     benchmarkLabel: "Optimistic (1.18x), growing 4.6% p.a.",
-    leaseReceiptsRatio: 4.0732,   // totalLifecycle / 276,000 fractional value
+    leaseReceiptsRatio: 4.8178,   // totalLifecycle / 276,000 fractional value
     breakevenYear: null,          // cumulative receipts never overtake the benchmark
     note: "Construction years FY2026-FY2028 carry no benchmark: the Cash Rebate during construction is capped at 30% of the Advance Consideration in total (82,800), and the minimum lease income only begins 24 months after operations commence. From FY2029 the benchmark is the Optimistic (1.18x) target of 32,618.18/yr, compounding at the same 4.6% p.a. as the receipts series. Because receipts start below the benchmark and both then grow at the same rate, the gap widens in absolute terms and cumulative receipts never overtake it. IMPORTANT: this schedule assumes the 10% components recur every year. The lease does not entitle you to 10% for 28 years. The construction rebate is capped at 82,800 in total, and the minimum lease income applies only for the first 24 months. Post-FY2030 receipts are the income-share stream, which on the base case is roughly 16,100/yr, not 27,600+."
   },
